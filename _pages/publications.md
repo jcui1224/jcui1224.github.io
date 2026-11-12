@@ -17,6 +17,32 @@ author_profile: true
 
 ## Conference
 
+<img align="top" width="600" src="/images/cosmio-figure4.png" alt="COSMIO examples of galaxy observations and cross-survey imputation" />
+
+[**COSMIO: A Benchmark for Cross-Survey Modality Imputation**](https://arxiv.org/abs/2611.04139)
+<br>
+Dichang Zhang, Yixuan Shao, Jiaqi Deng, **Jiali Cui**, Haotian Yin, Yuanpeng Liu, Xiang Gao, Zhiqiang Lao, Heather Yu, Simon Birrer, Dimitris Samaras <br>
+*Advances in Neural Information Processing Systems* ***(NeurIPS)***, 2026 (accepted)
+
+---
+
+<img align="top" width="600" src="/images/galaxy-morphology-figure1.png" alt="VLM-teacher framework for galaxy morphology classification" />
+
+[**A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology**](https://arxiv.org/abs/2608.02300)
+<br>
+Dichang Zhang, Jiaqi Deng, Yixuan Shao, Yuanpeng Liu, **Jiali Cui**, Zhiqiang Lao, Heather Yu, Liang Peng, Simon Birrer, Dimitris Samaras <br>
+*ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*, 2026 (accepted)
+
+---
+
+<img align="top" width="600" src="/images/where-to-learn-figure2.png" alt="Reconstruction error and geometry-aware saliency heatmaps on a 3D frame-shaped model" />
+
+[**Where to Learn Matters: Feature-Aware Sampling for Neural SDF Reconstruction**](https://doi.org/10.1145/3799825.3818745)
+<br>
+Haotian Yin, Jiaxing Zhang, Zhiqiang Lao, Yu Guo, Yuanpeng Liu, **Jiali Cui**, Heather Yu, Przemyslaw Musialski <br>
+*ACM SIGGRAPH Posters*, 2026 (accepted)
+
+---
 
 <img align="top" width="600" src="/images/github-nips-2023-2.png" />
 

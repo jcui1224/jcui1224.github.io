@@ -23,6 +23,33 @@ I am a Senior Research Scientist at Futurewei Technology. I received my PhD and 
 <div class="pub-list">
 
   <div class="pub-card">
+    <div class="pub-thumb"><img src="/images/cosmio-figure4.png" alt="COSMIO examples of galaxy observations and cross-survey imputation"></div>
+    <div class="pub-body">
+      <span class="pub-venue">NeurIPS 2026</span>
+      <div class="pub-title"><a href="https://arxiv.org/abs/2611.04139" target="_blank">COSMIO: A Benchmark for Cross-Survey Modality Imputation</a></div>
+      <div class="pub-authors">Dichang Zhang, Yixuan Shao, Jiaqi Deng, <strong>Jiali Cui</strong>, Haotian Yin, Yuanpeng Liu, Xiang Gao, Zhiqiang Lao, Heather Yu, Simon Birrer, Dimitris Samaras</div>
+    </div>
+  </div>
+
+  <div class="pub-card">
+    <div class="pub-thumb"><img src="/images/galaxy-morphology-figure1.png" alt="VLM-teacher framework for galaxy morphology classification"></div>
+    <div class="pub-body">
+      <span class="pub-venue">KDD 2026</span>
+      <div class="pub-title"><a href="https://arxiv.org/abs/2608.02300" target="_blank">A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology</a></div>
+      <div class="pub-authors">Dichang Zhang, Jiaqi Deng, Yixuan Shao, Yuanpeng Liu, <strong>Jiali Cui</strong>, Zhiqiang Lao, Heather Yu, Liang Peng, Simon Birrer, Dimitris Samaras</div>
+    </div>
+  </div>
+
+  <div class="pub-card">
+    <div class="pub-thumb"><img src="/images/where-to-learn-figure2.png" alt="Reconstruction error and geometry-aware saliency heatmaps on a 3D frame-shaped model"></div>
+    <div class="pub-body">
+      <span class="pub-venue">SIGGRAPH Posters 2026</span>
+      <div class="pub-title"><a href="https://doi.org/10.1145/3799825.3818745" target="_blank">Where to Learn Matters: Feature-Aware Sampling for Neural SDF Reconstruction</a></div>
+      <div class="pub-authors">Haotian Yin, Jiaxing Zhang, Zhiqiang Lao, Yu Guo, Yuanpeng Liu, <strong>Jiali Cui</strong>, Heather Yu, Przemyslaw Musialski</div>
+    </div>
+  </div>
+
+  <div class="pub-card">
     <div class="pub-thumb"><img src="/images/TMLR2026_Futurewei.png" alt="TMLR 2026"></div>
     <div class="pub-body">
       <span class="pub-venue">TMLR 2026</span>
